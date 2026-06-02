@@ -1,0 +1,79 @@
+order_line_id,order_id,product_id,product_name,category_name,seller_sku,quantity,unit_price,discount_amount
+1,5000,9009,Speaker,Electronics,SP-09,1,1924217,0
+2,5000,9007,Tablet,Electronics,TB-07,3,7942226,5000
+3,5000,9005,Headphone,Accessories,HP-05,2,1266146,5000
+4,5000,9008,Camera,Electronics,CM-08,1,10030474,10000
+5,5001,9010,Smartwatch,Accessories,SW-10,1,4993844,0
+6,5002,9001,Laptop Gaming,Electronics,LT-GM-01,1,14990848,10000
+7,5002,9005,Headphone,Accessories,HP-05,2,1166533,20000
+8,5002,9007,Tablet,Electronics,TB-07,3,7968868,20000
+9,5003,9001,Laptop Gaming,Electronics,LT-GM-01,1,14951118,0
+10,5004,9005,Headphone,Accessories,HP-05,3,1262662,5000
+11,5004,9009,Speaker,Electronics,SP-09,1,2007497,10000
+12,5004,9010,Smartwatch,Accessories,SW-10,3,5025711,10000
+13,5005,9003,Keyboard,Accessories,KB-03,1,628091,5000
+14,5005,9007,Tablet,Electronics,TB-07,2,7964129,20000
+15,5006,9004,Monitor,Electronics,MN-04,2,3507406,20000
+16,5006,9009,Speaker,Electronics,SP-09,1,2003687,10000
+17,5006,9001,Laptop Gaming,Electronics,LT-GM-01,2,14929083,0
+18,5007,9002,Wireless Mouse,Accessories,MS-WL-02,2,156708,5000
+19,5008,9008,Camera,Electronics,CM-08,2,9908420,10000
+20,5009,9001,Laptop Gaming,Electronics,LT-GM-01,3,15012395,5000
+21,5009,9010,Smartwatch,Accessories,SW-10,3,4935076,10000
+22,5009,9003,Keyboard,Accessories,KB-03,3,522803,20000
+23,5010,9004,Monitor,Electronics,MN-04,3,3478710,5000
+24,5011,9006,Smartphone,Electronics,PH-06,2,11931348,5000
+25,5011,9001,Laptop Gaming,Electronics,LT-GM-01,2,14988404,5000
+26,5011,9010,Smartwatch,Accessories,SW-10,2,4929844,10000
+27,5012,9004,Monitor,Electronics,MN-04,1,3485503,10000
+28,5013,9004,Monitor,Electronics,MN-04,1,3565983,10000
+29,5013,9005,Headphone,Accessories,HP-05,2,1199249,5000
+30,5013,9008,Camera,Electronics,CM-08,2,9918340,0
+31,5013,9001,Laptop Gaming,Electronics,LT-GM-01,2,15062210,10000
+32,5014,9001,Laptop Gaming,Electronics,LT-GM-01,2,14992539,5000
+33,5015,9002,Wireless Mouse,Accessories,MS-WL-02,1,171456,10000
+34,5015,9006,Smartphone,Electronics,PH-06,2,12013340,20000
+35,5015,9007,Tablet,Electronics,TB-07,1,8091448,5000
+36,5015,9003,Keyboard,Accessories,KB-03,2,513246,20000
+37,5016,9007,Tablet,Electronics,TB-07,1,8052135,5000
+38,5017,9010,Smartwatch,Accessories,SW-10,2,4922213,20000
+39,5017,9004,Monitor,Electronics,MN-04,1,3541787,10000
+40,5017,9009,Speaker,Electronics,SP-09,1,2041786,0
+41,5018,9006,Smartphone,Electronics,PH-06,1,11909551,10000
+42,5018,9003,Keyboard,Accessories,KB-03,1,510535,0
+43,5018,9005,Headphone,Accessories,HP-05,3,1138684,5000
+44,5018,9004,Monitor,Electronics,MN-04,2,3523588,20000
+45,5019,9002,Wireless Mouse,Accessories,MS-WL-02,2,246191,0
+46,5019,9003,Keyboard,Accessories,KB-03,1,587061,20000
+47,5019,9008,Camera,Electronics,CM-08,1,10044993,0
+48,5019,9007,Tablet,Electronics,TB-07,1,7960298,5000
+49,5020,9005,Headphone,Accessories,HP-05,1,1111326,0
+50,5020,9008,Camera,Electronics,CM-08,2,9903955,5000
+51,5020,9006,Smartphone,Electronics,PH-06,3,11994296,0
+52,5021,9010,Smartwatch,Accessories,SW-10,1,5051982,10000
+53,5021,9003,Keyboard,Accessories,KB-03,1,570917,20000
+54,5021,9001,Laptop Gaming,Electronics,LT-GM-01,2,14909618,0
+55,5022,9007,Tablet,Electronics,TB-07,3,8049293,0
+56,5022,9002,Wireless Mouse,Accessories,MS-WL-02,1,276072,10000
+57,5022,9003,Keyboard,Accessories,KB-03,2,619146,0
+58,5022,9009,Speaker,Electronics,SP-09,1,2004786,5000
+59,5023,9002,Wireless Mouse,Accessories,MS-WL-02,1,304334,10000
+60,5023,9005,Headphone,Accessories,HP-05,3,1199166,10000
+61,5023,9004,Monitor,Electronics,MN-04,3,3517880,5000
+62,5023,9007,Tablet,Electronics,TB-07,3,7917581,0
+63,5024,9009,Speaker,Electronics,SP-09,2,2083298,10000
+64,5024,9008,Camera,Electronics,CM-08,1,9901465,10000
+65,5024,9003,Keyboard,Accessories,KB-03,1,522131,10000
+66,5025,9002,Wireless Mouse,Accessories,MS-WL-02,3,262031,20000
+67,5025,9007,Tablet,Electronics,TB-07,1,8096841,10000
+68,5025,9008,Camera,Electronics,CM-08,2,9904411,10000
+69,5026,9004,Monitor,Electronics,MN-04,1,3450271,10000
+70,5026,9009,Speaker,Electronics,SP-09,2,2091421,0
+71,5026,9001,Laptop Gaming,Electronics,LT-GM-01,3,15010099,0
+72,5026,9010,Smartwatch,Accessories,SW-10,3,4999429,5000
+73,5027,9004,Monitor,Electronics,MN-04,2,3595239,0
+74,5027,9003,Keyboard,Accessories,KB-03,2,554088,5000
+75,5028,9003,Keyboard,Accessories,KB-03,2,572150,20000
+76,5029,9010,Smartwatch,Accessories,SW-10,2,4967066,5000
+77,5029,9004,Monitor,Electronics,MN-04,2,3547890,20000
+78,5029,9007,Tablet,Electronics,TB-07,2,8009528,10000

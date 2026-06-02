@@ -1,0 +1,31 @@
+order_id,customer_id,customer_name,phone_number,full_address,order_status,payment_method,shipping_fee,voucher_amount,order_created_at,platform
+5000,105,Hoang Van Huy,0913212208,"67 Quang Trung, Nghe An",SHIPPING,Bank Transfer,39571,10000,2026-04-23 00:28:49,TikTok Shop
+5001,108,Dang Thi Minh,0983610299,"88 Ha Long, Quang Ninh",DELIVERED,E-Wallet,25489,10000,2026-04-23 00:16:49,Shopee
+5002,101,Nguyen Van An,0948599280,"9 Ninh Kieu, Can Tho",DELIVERED,COD,25295,0,2026-04-22 23:45:49,TikTok Shop
+5003,110,Do Thi Phuong,0919475936,"12 Nguyen Trai, Thanh Xuan, Ha Noi",CONFIRMED,COD,28775,0,2026-04-22 22:19:49,TikTok Shop
+5004,107,Vu Van Linh,0929132128,"78 Tran Phu, Hai Chau, Da Nang",SHIPPING,E-Wallet,30068,10000,2026-04-22 22:22:49,TikTok Shop
+5005,109,Bui Van Nam,0925647942,"12 Nguyen Trai, Thanh Xuan, Ha Noi",PENDING,Bank Transfer,39784,20000,2026-04-22 18:02:49,TikTok Shop
+5006,110,Do Thi Phuong,0910902014,"45 Le Loi, District 1, Ho Chi Minh",SHIPPING,Bank Transfer,39925,0,2026-04-22 19:30:49,Shopee
+5007,101,Nguyen Van An,0955714556,"101 Tran Phu, Nha Trang",PENDING,COD,33213,50000,2026-04-23 00:16:49,TikTok Shop
+5008,106,Phan Thi Khanh,0940343359,"88 Ha Long, Quang Ninh",CANCELLED,COD,37191,50000,2026-04-22 23:17:49,TikTok Shop
+5009,103,Le Van Chi,0937235053,"101 Tran Phu, Nha Trang",CONFIRMED,Bank Transfer,24282,20000,2026-04-22 22:10:49,Shopee
+5010,109,Bui Van Nam,0982726352,"88 Ha Long, Quang Ninh",SHIPPING,COD,37721,20000,2026-04-23 00:07:49,Shopee
+5011,109,Bui Van Nam,0929419765,"88 Ha Long, Quang Ninh",SHIPPING,E-Wallet,20169,0,2026-04-22 17:50:49,TikTok Shop
+5012,105,Hoang Van Huy,0916610497,"88 Ha Long, Quang Ninh",SHIPPING,Bank Transfer,28258,0,2026-04-23 01:06:49,Shopee
+5013,106,Phan Thi Khanh,0956129712,"23 Lach Tray, Ngo Quyen, Hai Phong",CONFIRMED,E-Wallet,37651,10000,2026-04-22 18:27:49,TikTok Shop
+5014,110,Do Thi Phuong,0996993747,"67 Quang Trung, Nghe An",SHIPPING,Bank Transfer,21930,20000,2026-04-23 00:59:49,TikTok Shop
+5015,110,Do Thi Phuong,0989016998,"12 Nguyen Trai, Thanh Xuan, Ha Noi",SHIPPING,COD,21435,0,2026-04-23 00:27:49,TikTok Shop
+5016,101,Nguyen Van An,0904175985,"88 Ha Long, Quang Ninh",SHIPPING,Bank Transfer,27613,10000,2026-04-23 00:33:49,Shopee
+5017,110,Do Thi Phuong,0941409863,"88 Ha Long, Quang Ninh",CONFIRMED,E-Wallet,29785,50000,2026-04-22 21:46:49,TikTok Shop
+5018,101,Nguyen Van An,0934214183,"67 Quang Trung, Nghe An",CONFIRMED,E-Wallet,32148,10000,2026-04-22 18:01:49,Shopee
+5019,104,Pham Thi Dung,0923803067,"9 Ninh Kieu, Can Tho",DELIVERED,Bank Transfer,26434,20000,2026-04-22 18:04:49,TikTok Shop
+5020,106,Phan Thi Khanh,0902357907,"101 Tran Phu, Nha Trang",CANCELLED,E-Wallet,33572,0,2026-04-22 23:39:49,TikTok Shop
+5021,106,Phan Thi Khanh,0972396608,"88 Ha Long, Quang Ninh",SHIPPING,COD,26247,50000,2026-04-22 23:18:49,TikTok Shop
+5022,108,Dang Thi Minh,0967373048,"56 Hung Vuong, Hue",SHIPPING,COD,39898,10000,2026-04-22 22:20:49,TikTok Shop
+5023,104,Pham Thi Dung,0933863711,"12 Nguyen Trai, Thanh Xuan, Ha Noi",SHIPPING,COD,23335,50000,2026-04-22 21:55:49,TikTok Shop
+5024,110,Do Thi Phuong,0937871470,"23 Lach Tray, Ngo Quyen, Hai Phong",PENDING,E-Wallet,28054,10000,2026-04-23 01:05:49,Shopee
+5025,108,Dang Thi Minh,0950565854,"78 Tran Phu, Hai Chau, Da Nang",DELIVERED,COD,28771,10000,2026-04-22 18:28:49,Shopee
+5026,110,Do Thi Phuong,0951279349,"101 Tran Phu, Nha Trang",CANCELLED,E-Wallet,33331,20000,2026-04-22 19:38:49,TikTok Shop
+5027,110,Do Thi Phuong,0987033956,"9 Ninh Kieu, Can Tho",CANCELLED,COD,26195,0,2026-04-22 21:51:49,TikTok Shop
+5028,105,Hoang Van Huy,0932318353,"9 Ninh Kieu, Can Tho",DELIVERED,E-Wallet,38745,50000,2026-04-23 00:34:49,Shopee
+5029,108,Dang Thi Minh,0943676695,"45 Le Loi, District 1, Ho Chi Minh",PENDING,Bank Transfer,25237,50000,2026-04-23 00:24:49,TikTok Shop
